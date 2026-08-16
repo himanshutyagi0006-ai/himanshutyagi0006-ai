@@ -1,16 +1,16 @@
-💫 Hi 👋, I'm Himanshu Tyagi
-A passionate Data Science Engineer || Computer science Engineer || Data Analytics
+💫 Hi 👋, I'm Himanshu Tyagi<br>
+A passionate Data Science Engineer || Computer science Engineer || Data Analytics<br><br>
 
-Email Me 👉 ✉️ himanshutyagi0006.com For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ himanshutyagi0006.com For Collaboration/Project or Anything Else. 😊😊<br><br>
 
-🔭 I’m currently working on: Multi-Agent
-🌱 I’m currently learning:Ai/Ml
-👯 I’m looking to collaborate on: Multi-Agent
-🤔 I’m looking for help with: Your project here
-💬 Ask me about: Collaboration, Tech Support
-📫 How to reach me: himanshutyagi0006@gmai.com
-😄 Pronouns: Himanshu Tyagi
-⚡ Fun fact: I Love Tech and Tech Love Me
+🔭 I’m currently working on: Multi-Agent<br>
+🌱 I’m currently learning:Ai/Ml<br>
+👯 I’m looking to collaborate on: Multi-Agent<br>
+🤔 I’m looking for help with: Your project here<br>
+💬 Ask me about: Collaboration, Tech Support<br>
+📫 How to reach me: himanshutyagi0006@gmai.com<br>
+😄 Pronouns: Himanshu Tyagi<br>
+⚡ Fun fact: I Love Tech and Tech Love Me<br>
 <!-- Snake Game Repo View -->
 
 <div align="center">
