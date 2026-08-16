@@ -1,5 +1,5 @@
-💫 Hi 👋, I'm Himanshu Tyagi<br>
-A passionate Data Science Engineer || Computer science Engineer || Data Analytics<br><br>
+<h1>💫 Hi 👋, I'm Himanshu Tyagi</h1><br>
+<h3>A passionate Data Science Engineer || Computer science Engineer || Data Analytics</h3><br><br>
 
 Email Me 👉 ✉️ himanshutyagi0006.com For Collaboration/Project or Anything Else. 😊😊<br><br>
 
