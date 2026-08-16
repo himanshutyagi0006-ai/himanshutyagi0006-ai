@@ -1,3 +1,21 @@
+💫 Hi 👋, I'm Himanshu Tyagi
+A passionate Data Science Engineer || Computer science Engineer || Data Analytics
+
+Email Me 👉 ✉️ himanshutyagi0006.com For Collaboration/Project or Anything Else. 😊😊
+
+🔭 I’m currently working on: Multi-Agent
+🌱 I’m currently learning:Ai/Ml
+👯 I’m looking to collaborate on: Multi-Agent
+🤔 I’m looking for help with: Your project here
+💬 Ask me about: Collaboration, Tech Support
+📫 How to reach me: himanshutyagi0006@gmai.com
+😄 Pronouns: Himanshu Tyagi
+⚡ Fun fact: I Love Tech and Tech Love Me
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/_.atraye__tyagi006/?__pwa=1) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/himanshu-tyagi-24a353329/) 
